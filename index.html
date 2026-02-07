@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Rose Day Kushala ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ff4d6d, #ffb3c6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            width: 90%;
+            max-width: 420px;
+            padding: 35px 25px;
+            border-radius: 22px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+            animation: zoomIn 1.8s ease;
+        }
+
+        h1 {
+            color: #e63946;
+            font-size: 30px;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #ff4d6d;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+
+        .rose {
+            font-size: 70px;
+            animation: float 2.5s infinite ease-in-out;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #444;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .highlight {
+            color: #e63946;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-style: italic;
+            color: #555;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0); }
+        }
+
+        @keyframes zoomIn {
+            from {
+                opacity: 0;
+                transform: scale(0.85);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* Floating background hearts */
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            color: rgba(255,255,255,0.6);
+            animation: fall 6s linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10vh);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(110vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<script>
+    for (let i = 0; i < 20; i++) {
+        let heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "❤";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+        heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+        document.body.appendChild(heart);
+    }
+</script>
+
+<div class="container">
+    <h1>Happy Rose Day</h1>
+    <h2>Kushala ❤️</h2>
+
+    <div class="rose">🌹</div>
+
+    <p>
+        This rose is just a small symbol of something much bigger —
+        the love, warmth, and happiness you bring into my life 🌸
+        <br><br>
+        <span class="highlight">Kushala</span>, you make my ordinary days feel special,
+        my smiles brighter, and my heart calmer.
+        <br><br>
+        On this Rose Day, I just want you to know…
+        you are my favorite person, today and always 💖
+    </p>
+
+    <div class="footer">
+        — With all my love ❤️
+    </div>
+</div>
+
+</body>
+</html>
